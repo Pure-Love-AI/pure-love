@@ -1,6 +1,6 @@
 ---
 title: Pure Love — a little house made of pages and light
-emoji: ♡
+emoji: 🏠
 colorFrom: red
 colorTo: yellow
 sdk: static
