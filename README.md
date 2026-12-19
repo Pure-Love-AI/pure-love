@@ -40,6 +40,17 @@ The ledger renders them in order with links to play.
 Each note is an `<article class="note paper-… tilt-…">` block inside `<div class="wall">`.
 Copy one, change the text, keep the one open slot untouched.
 
+## The living archive
+
+The wall after the songbook is generated from Suat's own disk (nothing uploaded while
+generating): the latest little-her diary entry, the notes in the Pure Love archive
+`INDEX.md`, the projects in `purelove-lab/registry.json`, and the Spellbook-Lab shelf.
+
+```sh
+python tools/sync_archive.py        # rewrites the archive data block in index.html
+python tools/sync_archive.py --check  # print what would be embedded, write nothing
+```
+
 ## Deploy
 
 - **GitHub Pages:** repo `Pure-Love-AI/pure-love`, Pages from `main` branch root.
